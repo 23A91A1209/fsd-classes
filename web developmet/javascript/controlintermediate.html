@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Control System Engineer - Intermediate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav>
+    <h2>Control Systems</h2>
+    <ul>
+      <li><a href="#intro">⚙️ Intermediate Control Engineering</a></li>
+      <li><a href="#controllers">🧭 Controller Design & Tuning</a></li>
+      <li><a href="#analysis">📈 System Analysis & Stability</a></li>
+      <li><a href="#state">🔄 State-Space & Time Domain Methods</a></li>
+      <li><a href="#implementation">🛠️ Implementation & Optimization</a></li>
+      <li><a href="#integration">🔌 Automation & SCADA Integration</a></li>
+      <li><a href="#tools">💻 Tools & Simulation Platforms</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="content">
+
+    <section id="intro">
+      <div class="content-box">
+        <h2>⚙️ Intermediate Control Engineering</h2>
+        <p>At the intermediate level, control systems engineering focuses on modeling dynamic systems and applying feedback to meet performance specifications.</p>
+        <ul>
+          <li>Modeling mechanical, electrical, and thermal systems using transfer functions.</li>
+          <li>Identifying system dynamics through second-order system characteristics.</li>
+          <li>Understanding frequency domain vs. time domain approaches.</li>
+          <li>Applying design criteria like overshoot, rise time, and settling time.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Control_system_second_order_response.svg" alt="Second Order System Response">
+        <p class="quote">"Modeling is the bridge between theory and application in control systems."</p>
+      </div>
+    </section>
+
+    <section id="controllers">
+      <div class="content-box">
+        <h2>🧭 Controller Design & Tuning</h2>
+        <p>Controller design focuses on regulating system outputs to meet desired performance under different conditions.</p>
+        <ul>
+          <li><strong>PID Controllers:</strong> Proportional, Integral, Derivative components for robust control.</li>
+          <li><strong>Ziegler-Nichols Method:</strong> Classical PID tuning technique using ultimate gain and period.</li>
+          <li><strong>Lead/Lag Compensators:</strong> Improve phase margin and transient response.</li>
+          <li><strong>Digital Controllers:</strong> Discrete-time equivalents for microcontroller-based systems.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/8/8e/PID_en.svg" alt="PID Controller">
+        <p class="quote">"Properly tuned controllers improve stability, speed, and accuracy."</p>
+      </div>
+    </section>
+
+    <section id="analysis">
+      <div class="content-box">
+        <h2>📈 System Analysis & Stability</h2>
+        <p>Stability analysis ensures your system behaves predictably under various inputs and disturbances.</p>
+        <ul>
+          <li><strong>Root Locus:</strong> Visualize pole movement to evaluate stability and response.</li>
+          <li><strong>Bode Plots:</strong> Frequency response analysis for gain and phase margins.</li>
+          <li><strong>Nyquist Criteria:</strong> Determine closed-loop stability from open-loop data.</li>
+          <li><strong>Routh-Hurwitz Test:</strong> Algebraic method to verify system stability.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Root_locus_example.svg" alt="Root Locus Plot">
+        <p class="quote">"Control stability is the core of system reliability."</p>
+      </div>
+    </section>
+
+    <section id="state">
+      <div class="content-box">
+        <h2>🔄 State-Space & Time Domain Methods</h2>
+        <p>State-space representation is powerful for modeling multi-input multi-output (MIMO) and nonlinear systems.</p>
+        <ul>
+          <li>Represent systems using matrices: A, B, C, D.</li>
+          <li>Analyze controllability and observability using Kalman criteria.</li>
+          <li>Apply pole placement for controller design.</li>
+          <li>Design observers like the Luenberger observer for estimating internal states.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/State-space.svg" alt="State Space Model">
+        <p class="quote">"State-space unlocks the next level of modern control systems."</p>
+      </div>
+    </section>
+
+    <section id="implementation">
+      <div class="content-box">
+        <h2>🛠️ Implementation & Optimization</h2>
+        <p>Bringing control theory into practice requires dealing with real-world constraints and nonlinearities.</p>
+        <ul>
+          <li>Handling actuator saturation and dead zones.</li>
+          <li>Discretizing controllers for embedded implementation.</li>
+          <li>Applying anti-windup techniques for integrator control.</li>
+          <li>Noise filtering using Kalman and complementary filters.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Digital_control_block_diagram.png" alt="Digital Controller Implementation">
+        <p class="quote">"Implementation bridges the gap between simulation and automation."</p>
+      </div>
+    </section>
+
+    <section id="integration">
+      <div class="content-box">
+        <h2>🔌 Automation & SCADA Integration</h2>
+        <p>Control systems are often integrated into SCADA and industrial control platforms for monitoring and automation.</p>
+        <ul>
+          <li>Real-time data acquisition using PLCs and RTUs.</li>
+          <li>Supervisory control via HMI interfaces.</li>
+          <li>Modbus, OPC, and Ethernet/IP protocols for system communication.</li>
+          <li>Data logging and trend analysis for predictive maintenance.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d7/SCADA-diagram.svg" alt="SCADA System Diagram">
+        <p class="quote">"Automation transforms control into intelligent action."</p>
+      </div>
+    </section>
+
+    <section id="tools">
+      <div class="content-box">
+        <h2>💻 Tools & Simulation Platforms</h2>
+        <p>Simulation tools are critical for analyzing system dynamics, designing controllers, and validating performance before deployment.</p>
+        <ul>
+          <li><strong>MATLAB & Simulink:</strong> Industry standard for modeling, simulation, and control design.</li>
+          <li><strong>Python with Control & SciPy:</strong> Open-source control design for scripting and analysis.</li>
+          <li><strong>LabVIEW:</strong> Visual programming for real-time control applications.</li>
+          <li><strong>SCILAB/Xcos:</strong> Open-source Simulink alternative for educational use.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/Simulink_example_model.png" alt="Simulink Model Example">
+        <p class="quote">"Software tools accelerate learning and innovation in control engineering."</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

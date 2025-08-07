@@ -1,0 +1,87 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    height:100svh;
+    perspective: 1000px;
+}
+.cube{
+    position:relative;
+    width:200px;
+    height:200px;
+    border:0px solid whitesmoke;
+    transform-style: preserve-3d;
+    animation:myanimation 5s infinite linear;
+   
+} 
+@keyframes myanimation{
+    100% {
+        transform:rotateX(360deg) rotateZ(360deg);
+    }
+}
+
+.left{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color: green;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:0px solid white;  */
+    transform:rotateY(90deg) translateZ(100px); 
+}
+.r{
+    border:2px solid black;
+}
+.right{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color:blue;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:2px solid white;  */
+    transform:rotateY(90deg) translateZ(-100px); 
+}
+.top{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color:orange;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:2px solid white;  */
+    transform:rotateX(90deg) translateZ(100px); 
+}
+.bottom{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color:red;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:2px solid white;  */
+    transform:rotateX(90deg) translateZ(-100px); 
+}
+.front{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color:white;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:2px solid white;  */
+    transform:translateZ(100px); 
+}
+.back{
+    position:absolute;
+    width:200px;
+    height:200px;
+    display:grid;
+    background-color:yellow;
+    grid-template-columns: 1fr 1fr 1fr; 
+    /* border:2px solid white;  */
+    transform:translateZ(-100px); 
+}
+

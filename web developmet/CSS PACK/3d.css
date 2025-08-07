@@ -1,0 +1,39 @@
+body{
+    background-color:black;
+     display:flex;
+     justify-content: center;
+     align-items: center;
+}
+.parent{
+    transform-style: preserve-3d;
+    perspective:800px;
+    border:1px solid white;
+    width:500px;
+    height:500px;
+    align-items: center;
+    justify-content: center;
+    display:flex;
+}
+.card{
+    width:200px;
+    height:200px;
+    background-color:hotpink;
+    padding:10px;
+    animation-name: myanimations;
+    transform: rotateY(40deg);
+   animation-duration: 4s;
+    animation-iteration-count: infinite;
+     transform-style: preserve-3d;
+}
+@keyframes myanimations{
+    0%{
+        transform:rotateX(10deg);
+    }
+    50%{
+        transform: rotateY(20deg);
+    }
+    100%{
+        transform:rotateY(30deg);
+    }
+
+}

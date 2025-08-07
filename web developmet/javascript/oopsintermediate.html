@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OOP - Intermediate</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static.css" />
+</head>
+<body>
+
+  <nav>
+    <h2>Intermediate OOP</h2>
+    <ul>
+      <li><a href="#access-modifiers">🔑 Access Modifiers Deep Dive</a></li>
+      <li><a href="#method-overloading">➕ Method Overloading</a></li>
+      <li><a href="#method-overriding">⚡ Method Overriding & Super</a></li>
+      <li><a href="#abstract-classes">🧩 Abstract Classes & Methods</a></li>
+      <li><a href="#interfaces">🔗 Interfaces</a></li>
+      <li><a href="#composition">🧱 Composition vs. Inheritance</a></li>
+      <li><a href="#exceptions">⚠️ Exception Handling</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+
+    <section id="access-modifiers">
+      <div class="content-box">
+        <h2>🔑 Access Modifiers Deep Dive</h2>
+        <p>Understanding the full scope of access modifiers is crucial for robust encapsulation and modular design in OOP.</p>
+        <ul>
+          <li><strong>Public:</strong> Accessible from anywhere.</li>
+          <li><strong>Private:</strong> Accessible only within the defining class.</li>
+          <li><strong>Protected:</strong> Accessible within the defining class and by subclasses.</li>
+          <li><strong>Default/Package-Private:</strong> (Java specific) Accessible within the same package.</li>
+          <li>Best practices for choosing appropriate access levels.</li>
+        </ul>
+        <img src="oop_acces.jpg" alt="Access Modifiers Diagram" style="width:200px;">
+        <p class="quote">"Proper access control is the cornerstone of secure and maintainable code."</p>
+      </div>
+    </section>
+
+    <section id="method-overloading">
+      <div class="content-box">
+        <h2>➕ Method Overloading</h2>
+        <p>Method overloading allows multiple methods within the same class to share the same name but differ in their parameters.</p>
+        <ul>
+          <li>Defining methods with the same name but different argument lists (number, type, or order).</li>
+          <li>Compile-time polymorphism (static polymorphism).</li>
+          <li>Use cases: providing flexible ways to call the same operation.</li>
+          <li>Distinction between method overloading and method overriding.</li>
+          <li>Common examples in standard libraries.</li>
+        </ul>
+        <img src="oop_method.png" alt="Method Overloading Diagram" style="width:200px;">
+        <p class="quote">"Overloading offers versatility by allowing functions to adapt to various inputs."</p>
+      </div>
+    </section>
+
+    <section id="method-overriding">
+      <div class="content-box">
+        <h2>⚡ Method Overriding & Super</h2>
+        <p>Method overriding allows a subclass to provide a specific implementation of a method that is already provided by one of its superclasses.</p>
+        <ul>
+          <li>Run-time polymorphism (dynamic polymorphism).</li>
+          <li>Rules for overriding methods (same signature, access level, etc.).</li>
+          <li>The `super` keyword: calling the superclass's method/constructor.</li>
+          <li>Virtual functions (C++ concept) and dynamic method dispatch.</li>
+          <li>Practical scenarios where overriding is essential.</li>
+        </ul>
+        <img src="./oop_overriding .png"alt="Method Overriding Diagram" style="width:200px;">
+        <p class="quote">"Overriding tailors inherited behavior to specific class needs."</p>
+      </div>
+    </section>
+
+    <section id="abstract-classes">
+      <div class="content-box">
+        <h2>🧩 Abstract Classes & Methods</h2>
+        <p>Abstract classes and methods provide a blueprint for other classes without full implementation, enforcing certain structures.</p>
+        <ul>
+          <li>Defining an abstract class (cannot be instantiated directly).</li>
+          <li>Defining abstract methods (must be implemented by concrete subclasses).</li>
+          <li>Use cases for abstract classes: defining common interfaces and shared logic.</li>
+          <li>Differences between abstract classes and interfaces.</li>
+          <li>Designing class hierarchies using abstraction.</li>
+        </ul>
+        <img src="oop_abstract.png" alt="Abstract Classes Diagram" style="width:200px;">
+        <p class="quote">"Abstract classes lay the groundwork for a family of related objects."</p>
+      </div>
+    </section>
+
+    <section id="interfaces">
+      <div class="content-box">
+        <h2>🔗 Interfaces</h2>
+        <p>Interfaces define a contract of behavior that implementing classes must adhere to, enabling multiple inheritance of type.</p>
+        <ul>
+          <li>Defining an interface (contains only abstract methods and constants).</li>
+          <li>Implementing multiple interfaces by a single class.</li>
+          <li>Distinction from abstract classes: "has-a" vs. "is-a" relationship (in some contexts).</li>
+          <li>Default and static methods in interfaces (Java 8+).</li>
+          <li>Achieving loose coupling and dependency inversion.</li>
+        </ul>
+        <img src="oop_interface.jpg" alt="Interface Diagram" style="width:200px;">
+        <p class="quote">"Interfaces define 'what to do', leaving 'how to do it' to implementers."</p>
+      </div>
+    </section>
+
+    <section id="composition">
+      <div class="content-box">
+        <h2>🧱 Composition vs. Inheritance</h2>
+        <p>Understanding when to use composition (has-a) over inheritance (is-a) is a critical design decision in OOP.</p>
+        <ul>
+          <li><strong>Inheritance (is-a):</strong> Subclass is a specialized type of superclass.</li>
+          <li><strong>Composition (has-a):</strong> A class contains an object of another class.</li>
+          <li>Benefits of composition: flexibility, reduced coupling, easier testing.</li>
+          <li>When inheritance is still appropriate.</li>
+          <li>The "prefer composition over inheritance" principle.</li>
+        </ul>
+        <img src="oop_compoinher.jpg" alt="Composition vs. Inheritance Diagram" style="width:200px;">
+        <p class="quote">"Favoring composition promotes more flexible and resilient designs."</p>
+      </div>
+    </section>
+
+    <section id="exceptions">
+      <div class="content-box">
+        <h2>⚠️ Exception Handling</h2>
+        <p>Managing errors gracefully using exception handling mechanisms is vital for robust object-oriented applications.</p>
+        <ul>
+          <li>Understanding runtime errors vs. compile-time errors.</li>
+          <li>The `try-catch-finally` block for handling exceptions.</li>
+          <li>Throwing custom exceptions for specific error scenarios.</li>
+          <li>Checked vs. Unchecked exceptions (Java concept).</li>
+          <li>Best practices for effective exception handling and logging.</li>
+        </ul>
+        <img src="oop_Exe.png" alt="Exception Handling Diagram" style="width:200px;">
+        <p class="quote">"Handle exceptions gracefully to prevent crashes and provide clear feedback."</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

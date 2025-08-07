@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function fun(event){
+        event.preventDefault()
+        console.log(event.target.value)
+    }
+</script>
+<body>
+    <!-- <button onclick="fun()">click</button>
+    <button onmousedown="fun()">click</button> -->
+    <form>
+        <label>First Name</label>
+        <input type="text" onchange="fun(event)" required>
+        <label>Last Name:</label>
+        <input type="text" onchange="fun(event)"><br><br>
+        <label>Date of Birth:</label>
+        <input type="date" onchange="fun(event)"/><br><br>
+        <label> Age:</label>
+        <input type="number" onchange="fun(event)"/><br><br>
+        <label>Gender</label>
+        <select onchange="fun(event)">
+            <option>Male</option>
+            <option>Female</option>
+            <option>Others</option>
+        </select>
+        <br><br>
+        <label>phn.no:</label>
+        <input type="number" minlength="0" maxlength="10" onchangr="fun(event)">
+
+    </form>
+
+    <!-- <h1>Cirrculam Vitae</h1>
+        <form>
+            <label>First Name:</label>
+            <input type="text" onchange="fun()" required/>
+            <label>Last Name:</label>
+            <input type="text">
+            <br>
+            <br>
+            <label>Date of Birth:</label>
+            <input type="date"/>
+            <label> Age:</label>
+            <input type="number"/>
+            <br>
+            <br>
+            <label>Gender</label>
+            <select>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Others</option>
+            </select>
+            <br>
+            <br>
+            <label>phn.no:</label>
+            <input type="number" minlength="0" maxlength="10">
+            <label>Email Address:</label>
+            <input type="text"/>
+            <br>
+            <br>
+            <br>
+            <br>
+            <label>Programming Languages</label>
+            <input type="checkbox"/>
+            <label>java</label>
+            <input type="checkbox"/>
+            <label>javascript</label>
+            <input type="checkbox"/>
+            <label>python</label>
+            <br>
+            <br>
+            <br>
+            <input type="submit"/>
+            <input type="reset"/>
+        </form> -->
+
+</body>
+</html>

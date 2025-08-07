@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OOP for Beginners</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static.css" />
+</head>
+<body>
+
+  <nav>
+    <h2>OOP Basics</h2>
+    <ul>
+      <li><a href="#what-is-oop">💡 What is OOP?</a></li>
+      <li><a href="#classes-objects">📦 Classes & Objects</a></li>
+      <li><a href="#attributes-methods">📝 Attributes & Methods</a></li>
+      <li><a href="#constructors">🛠️ Constructors</a></li>
+      <li><a href="#encapsulation-intro">🔒 Encapsulation (Intro)</a></li>
+      <li><a href="#inheritance-intro">🧬 Inheritance (Intro)</a></li>
+      <li><a href="#polymorphism-intro">🌈 Polymorphism (Intro)</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+
+    <section id="what-is-oop">
+      <div class="content-box">
+        <h2>💡 What is OOP?</h2>
+        <p>Object-Oriented Programming (OOP) is a way of organizing code around "objects" rather than just functions and logic. Think of it like building with LEGO bricks instead of just writing instructions.</p>
+        <ul>
+          <li>Understanding why OOP is used (makes code organized, reusable).</li>
+          <li>Brief comparison with traditional procedural programming.</li>
+          <li>Key ideas: everything is an object, objects interact.</li>
+          <li>Common programming languages that use OOP (Java, Python, C++, C#).</li>
+        </ul>
+        <img src="oop.png" alt="OOP Concept Diagram" style="width:250px;">
+        <p class="quote">"OOP helps us build software like we build things in the real world: with distinct parts."</p>
+      </div>
+    </section>
+
+    <section id="classes-objects">
+      <div class="content-box">
+        <h2>📦 Classes & Objects</h2>
+        <p>In OOP, a **Class** is like a blueprint or a template, and an **Object** is a real item built from that blueprint.</p>
+        <ul>
+          <li><strong>Class:</strong> Defines what an object will have (properties) and what it can do (actions). Example: "Car Blueprint".</li>
+          <li><strong>Object:</strong> A specific instance of a class. Example: "My Red Car", "Your Blue Car".</li>
+          <li>How to define a simple class in a programming language (conceptually).</li>
+          <li>How to create (instantiate) an object from a class.</li>
+        </ul>
+        <img src="oop_obj.jpg" alt="Class and Object Illustration" style="width:200px;">
+        <p class="quote">"Classes are ideas, objects are realities."</p>
+      </div>
+    </section>
+
+    <section id="attributes-methods">
+      <div class="content-box">
+        <h2>📝 Attributes & Methods</h2>
+        <p>Objects have characteristics (**attributes**) and can perform actions (**methods**).</p>
+        <ul>
+          <li><strong>Attributes (Properties):</strong> The data or characteristics of an object. For a "Car" object: color, speed, model.</li>
+          <li><strong>Methods (Behaviors/Functions):</strong> The actions an object can perform. For a "Car" object: start(), accelerate(), brake().</li>
+          <li>How attributes store an object's state.</li>
+          <li>How methods define an object's functionality.</li>
+          <li>Simple examples of accessing attributes and calling methods.</li>
+        </ul>
+        <img src="oop_attri.jpg" alt="Attributes and Methods Diagram" style="width:200px;">
+        <p class="quote">"Objects are defined by what they have and what they can do."</p>
+      </div>
+    </section>
+
+    <section id="constructors">
+      <div class="content-box">
+        <h2>🛠️ Constructors</h2>
+        <p>A **constructor** is a special method used to create and initialize an object when it's first made.</p>
+        <ul>
+          <li>What a constructor's purpose is (setting initial values for attributes).</li>
+          <li>How constructors are named (often same as the class name).</li>
+          <li>Basic syntax for defining a constructor.</li>
+          <li>Using parameters in constructors to provide initial data.</li>
+          <li>Why constructors are essential for object creation.</li>
+        </ul>
+        <img src="oop_const.png" alt="Constructor Diagram" style="width:200px; margin-top: 10px;">
+        <p class="quote">"A constructor is the birth ceremony for an object."</p>
+      </div>
+    </section>
+
+    <section id="encapsulation-intro">
+      <div class="content-box">
+        <h2>🔒 Encapsulation (Intro)</h2>
+        <p>**Encapsulation** is like putting a protective capsule around an object's data, allowing controlled access to it.</p>
+        <ul>
+          <li>Hiding internal details and showing only what's necessary.</li>
+          <li>The idea of "private" vs. "public" parts of an object.</li>
+          <li>Using getter and setter methods to access and modify private data safely.</li>
+          <li>Benefits: Makes code safer and easier to manage.</li>
+        </ul>
+        <img src="oop_encap.png" alt="Encapsulation Concept" style="width:150px;">
+        <p class="quote">"Encapsulation protects an object's inner workings."</p>
+      </div>
+    </section>
+
+    <section id="inheritance-intro">
+      <div class="content-box">
+        <h2>🧬 Inheritance (Intro)</h2>
+        <p>**Inheritance** allows one class to inherit properties and behaviors from another class, promoting code reuse.</p>
+        <ul>
+          <li>Understanding the "is-a" relationship (e.g., "A Dog IS-A Animal").</li>
+          <li>Parent class (superclass) and child class (subclass).</li>
+          <li>Child classes get features from parents, and can add their own.</li>
+          <li>Simple examples of inheritance (e.g., Vehicle -> Car, Bike).</li>
+          <li>Benefits: reduces duplicate code.</li>
+        </ul>
+        <img src="oop_inheritance.jpg" alt="Inheritance Concept" style="width:200px; margin-top: 10px;">
+        <p class="quote">"Inheritance means building on what's already built."</p>
+      </div>
+    </section>
+
+    <section id="polymorphism-intro">
+      <div class="content-box">
+        <h2>🌈 Polymorphism (Intro)</h2>
+        <p>**Polymorphism** means "many forms." It allows objects of different classes to be treated as objects of a common type.</p>
+        <ul>
+          <li>The idea that a single action can behave differently depending on the object.</li>
+          <li>Example: A "draw()" method could draw a Circle, a Square, or a Triangle differently.</li>
+          <li>Simple illustration of method overriding (child class providing its own version of a parent's method).</li>
+          <li>Benefits: Makes code more flexible and adaptable.</li>
+        </ul>
+        <img src="oop_poly.jpg" alt="Polymorphism Concept" style="width:200px; height:200px;">
+        <p class="quote">"Polymorphism allows one interface to have many implementations."</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

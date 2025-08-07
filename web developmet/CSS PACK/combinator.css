@@ -1,0 +1,12 @@
+/* .parent  h1{
+    color:palevioletred;
+}
+
+
+.great > h1{
+    color:blue
+} */
+
+div ~  p{
+    color:red;
+}

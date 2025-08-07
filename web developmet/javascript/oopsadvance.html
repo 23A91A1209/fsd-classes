@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>OOP - Advanced</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static.css" />
+</head>
+<body>
+
+  <nav>
+    <h2>Advanced OOP</h2>
+    <ul>
+      <li><a href="#design-patterns">📐 Design Patterns</a></li>
+      <li><a href="#solid">💡 S.O.L.I.D Principles</a></li>
+      <li><a href="#generics">🧪 Generics & Type Parameters</a></li>
+      <li><a href="#reflection">🔍 Reflection & Metaprogramming</a></li>
+      <li><a href="#concurrency">🔗 Concurrency & Threading in OOP</a></li>
+      <li><a href="#testing">✅ Unit Testing & Mocking</a></li>
+      <li><a href="#functional-oop">🔄 Functional Programming & OOP</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+
+    <section id="design-patterns">
+      <div class="content-box">
+        <h2>📐 Design Patterns</h2>
+        <p>Design patterns are reusable solutions to common problems in software design, promoting best practices, flexibility, and maintainability.</p>
+        <ul>
+          <li><strong>Creational Patterns:</strong> Singleton, Factory Method, Abstract Factory, Builder, Prototype.</li>
+          <li><strong>Structural Patterns:</strong> Adapter, Decorator, Facade, Bridge, Composite, Proxy, Flyweight.</li>
+          <li><strong>Behavioral Patterns:</strong> Observer, Strategy, Command, Iterator, Template Method, State, Chain of Responsibility.</li>
+          <li>Understanding the problem each pattern solves and its trade-offs.</li>
+          <li>Applying patterns to build robust and scalable systems.</li>
+        </ul>
+        <img src="oop_pattern.webp" alt="Design Patterns Logo" style="width:180px;">
+        <p class="quote">"Design patterns are the accumulated wisdom of experienced object-oriented developers."</p>
+      </div>
+    </section>
+
+    <section id="solid">
+      <div class="content-box">
+        <h2>💡 S.O.L.I.D Principles</h2>
+        <p>The S.O.L.I.D principles are five design principles intended to make software designs more understandable, flexible, and maintainable.</p>
+        <ul>
+          <li><strong>S: Single Responsibility Principle (SRP):</strong> A class should have only one reason to change.</li>
+          <li><strong>O: Open/Closed Principle (OCP):</strong> Software entities should be open for extension, but closed for modification.</li>
+          <li><strong>L: Liskov Substitution Principle (LSP):</strong> Subtypes must be substitutable for their base types.</li>
+          <li><strong>I: Interface Segregation Principle (ISP):</strong> Clients should not be forced to depend on interfaces they do not use.</li>
+          <li><strong>D: Dependency Inversion Principle (DIP):</strong> Depend on abstractions, not concretions.</li>
+        </ul>
+        <img src="oop_solid.png" alt="SOLID Principles Diagram" style="width:200px;">
+        <p class="quote">"Adhering to SOLID principles leads to highly resilient and adaptable codebases."</p>
+      </div>
+    </section>
+
+    <section id="generics">
+      <div class="content-box">
+        <h2>🧪 Generics & Type Parameters</h2>
+        <p>Generics enable writing flexible, reusable code that works with different data types while maintaining type safety.</p>
+        <ul>
+          <li>Parametric polymorphism in OOP.</li>
+          <li>Implementing generic classes, interfaces, and methods.</li>
+          <li>Type erasure (Java) vs. reification (C#, C++ templates).</li>
+          <li>Bounded type parameters and wildcards.</li>
+          <li>Use cases: collections, data structures, and algorithms.</li>
+        </ul>
+        <img src="oop_generics.png" alt="Generics Diagram" style="width:220px;">
+        <p class="quote">"Generics provide power and safety by allowing code to operate on types specified later."</p>
+      </div>
+    </section>
+
+    <section id="reflection">
+      <div class="content-box">
+        <h2>🔍 Reflection & Metaprogramming</h2>
+        <p>Reflection allows a program to inspect and modify its own structure and behavior at runtime, enabling advanced metaprogramming.</p>
+        <ul>
+          <li>Inspecting classes, methods, fields, and constructors dynamically.</li>
+          <li>Invoking methods and accessing fields at runtime.</li>
+          <li>Creating instances of classes dynamically.</li>
+          <li>Use cases: dependency injection, ORMs, serialization/deserialization, testing frameworks.</li>
+          <li>Trade-offs: performance overhead, security implications.</li>
+        </ul>
+        <img src="oop_meta.png" alt="Reflection Diagram" style="width:200px; margin-top: 10px;">
+        <p class="quote">"Reflection empowers programs to understand and manipulate themselves."</p>
+      </div>
+    </section>
+
+    <section id="concurrency">
+      <div class="content-box">
+        <h2>🔗 Concurrency & Threading in OOP</h2>
+        <p>Designing thread-safe and concurrent object-oriented applications requires careful consideration of shared state and synchronization.</p>
+        <ul>
+          <li>Understanding threads, processes, and concurrency models.</li>
+          <li>Synchronization primitives: locks, mutexes, semaphores.</li>
+          <li>Avoiding common concurrency issues: deadlocks, race conditions, livelocks.</li>
+          <li>Immutable objects and their role in concurrent programming.</li>
+          <li>Concurrent collections and atomic operations.</li>
+        </ul>
+        <img src="oop_concurency.png" alt="Concurrency Diagram" style="width:200px;">
+        <p class="quote">"Concurrency in OOP navigates shared state to unleash parallel power."</p>
+      </div>
+    </section>
+
+    <section id="testing">
+      <div class="content-box">
+        <h2>✅ Unit Testing & Mocking</h2>
+        <p>Advanced OOP development heavily relies on robust testing strategies, particularly unit testing and mocking, to ensure code quality.</p>
+        <ul>
+          <li>Principles of good unit testing: F.I.R.S.T. (Fast, Independent, Repeatable, Self-validating, Timely).</li>
+          <li>Test-Driven Development (TDD) methodology.</li>
+          <li>Mocking, stubbing, and spying for isolating units under test.</li>
+          <li>Dependency injection for testability.</li>
+          <li>Using popular testing frameworks (JUnit, NUnit, Pytest, Mockito).</li>
+        </ul>
+        <img src="oop_unit.png" alt="Unit Testing Diagram" style="width:180px;">
+        <p class="quote">"Rigorous testing validates that individual objects behave exactly as designed."</p>
+      </div>
+    </section>
+
+    <section id="functional-oop">
+      <div class="content-box">
+        <h2>🔄 Functional Programming & OOP</h2>
+        <p>Exploring the convergence and integration of functional programming concepts within object-oriented paradigms.</p>
+        <ul>
+          <li>Higher-order functions and lambdas in OOP languages.</li>
+          <li>Immutability and pure functions in an object-oriented context.</li>
+          <li>Using streams/pipelines for data processing.</li>
+          <li>Pattern matching and algebraic data types (where applicable).</li>
+          <li>When to combine functional and object-oriented styles for cleaner code.</li>
+        </ul>
+        <img src="oop_fun.png" alt="Functional Programming Diagram" style="width:200px;">
+        <p class="quote">"Blending functional purity with object-oriented structure can lead to highly expressive code."</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

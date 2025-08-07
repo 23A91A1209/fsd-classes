@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Control System Engineer - Advanced</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static.css" />
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav>
+    <h2>Control Systems</h2>
+    <ul>
+      <li><a href="#intro">⚙️ Advanced Control Theory</a></li>
+      <li><a href="#nonlinear">🔄 Nonlinear & MIMO Systems</a></li>
+      <li><a href="#optimal">📈 Optimal & Robust Control</a></li>
+      <li><a href="#adaptive">🧠 Adaptive & Intelligent Systems</a></li>
+      <li><a href="#predictive">🧪 Model Predictive Control (MPC)</a></li>
+      <li><a href="#security">🛡️ Cybersecurity & Standards</a></li>
+      <li><a href="#tools">💻 Tools, Software & Integration</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="content">
+
+    <section id="intro">
+      <div class="content-box">
+        <h2>⚙️ Advanced Control Theory</h2>
+        <p>Advanced control theory deals with designing controllers for complex, uncertain, and time-varying systems across multiple domains.</p>
+        <ul>
+          <li>State feedback and observer design using eigenvalue placement.</li>
+          <li>Linear Quadratic Regulator (LQR) for optimal performance.</li>
+          <li>Controllability, observability, and Kalman decomposition.</li>
+          <li>Advanced stability criteria: Lyapunov and input-to-state stability (ISS).</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Control_system_blocks_with_Kalman_filter.svg" alt="State Observer and Controller">
+        <p class="quote">"Advanced control bridges precision and adaptability in real-world systems."</p>
+      </div>
+    </section>
+
+    <section id="nonlinear">
+      <div class="content-box">
+        <h2>🔄 Nonlinear & MIMO Systems</h2>
+        <p>Most real-world systems are nonlinear or involve multiple interacting inputs and outputs, requiring specialized control strategies.</p>
+        <ul>
+          <li>Feedback linearization for nonlinear dynamics control.</li>
+          <li>Sliding Mode Control (SMC) for robustness under uncertainty.</li>
+          <li>MIMO system modeling using multivariable transfer functions and state-space models.</li>
+          <li>Input-output decoupling and interaction minimization.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/Control_system_feedback.svg" alt="MIMO Control Block">
+        <p class="quote">"Nonlinear systems require control beyond classical PID strategies."</p>
+      </div>
+    </section>
+
+    <section id="optimal">
+      <div class="content-box">
+        <h2>📈 Optimal & Robust Control</h2>
+        <p>Optimal and robust control ensures performance under uncertainty, noise, and disturbances while meeting design objectives.</p>
+        <ul>
+          <li>Linear Quadratic Gaussian (LQG) and H∞ control for performance vs. robustness.</li>
+          <li>Min-max control to handle worst-case scenarios.</li>
+          <li>Sensitivity analysis for gain and phase margins in uncertain systems.</li>
+          <li>Convex optimization approaches in controller synthesis.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3b/LQR_block_diagram.png" alt="Optimal Control Diagram">
+        <p class="quote">"Optimal control achieves more with less energy, time, and error."</p>
+      </div>
+    </section>
+
+    <section id="adaptive">
+      <div class="content-box">
+        <h2>🧠 Adaptive & Intelligent Systems</h2>
+        <p>Adaptive systems learn and adjust in real time, while intelligent control leverages AI techniques for better decisions.</p>
+        <ul>
+          <li>Model Reference Adaptive Control (MRAC) and self-tuning regulators.</li>
+          <li>Fuzzy logic controllers for systems with vague or linguistic rules.</li>
+          <li>Neural network-based control and reinforcement learning.</li>
+          <li>Observer-based adaptation using Kalman or Extended Kalman Filters (EKF).</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e8/Adaptive_control_loop.svg" alt="Adaptive Control Diagram">
+        <p class="quote">"Adaptive control systems evolve with the environment they operate in."</p>
+      </div>
+    </section>
+
+    <section id="predictive">
+      <div class="content-box">
+        <h2>🧪 Model Predictive Control (MPC)</h2>
+        <p>MPC optimizes control actions over a future prediction horizon while satisfying constraints.</p>
+        <ul>
+          <li>Real-time optimization using constrained cost functions.</li>
+          <li>Prediction models built from system identification or physical laws.</li>
+          <li>Applications in process control, autonomous systems, and energy management.</li>
+          <li>Robust and stochastic MPC extensions for uncertain systems.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f5/MPC_control_diagram.svg" alt="Model Predictive Control Diagram">
+        <p class="quote">"MPC brings foresight to control engineering."</p>
+      </div>
+    </section>
+
+    <section id="security">
+      <div class="content-box">
+        <h2>🛡️ Cybersecurity & Standards</h2>
+        <p>Advanced control systems in industrial and autonomous settings must be secure, standardized, and resilient to cyber threats.</p>
+        <ul>
+          <li>ISA/IEC 62443 and NIST SP 800 guidelines for industrial control system (ICS) security.</li>
+          <li>Secure communication protocols: OPC UA, MQTT, and TLS-based control loops.</li>
+          <li>Detection and mitigation of cyber-physical threats in real-time.</li>
+          <li>Compliance with ISO 26262 (automotive) and DO-178C (aerospace).</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cybersecurity_shield_icon.svg" alt="Cybersecurity Shield" style="width:140px; margin-top: 10px;">
+        <p class="quote">"Security is not optional in autonomous and connected control systems."</p>
+      </div>
+    </section>
+
+    <section id="tools">
+      <div class="content-box">
+        <h2>💻 Tools, Software & Integration</h2>
+        <p>Advanced software and hardware platforms are essential for modeling, simulating, testing, and deploying complex control systems.</p>
+        <ul>
+          <li><strong>MATLAB/Simulink:</strong> Gold standard for simulation, MPC, and optimization control.</li>
+          <li><strong>Python & SciPy:</strong> Open-source platform with Control, NumPy, PyTorch for AI control systems.</li>
+          <li><strong>ROS (Robot Operating System):</strong> For real-time control in robotics and automation.</li>
+          <li><strong>LabVIEW & PXI:</strong> Real-time hardware-in-the-loop (HIL) testing.</li>
+          <li><strong>Digital Twin Systems:</strong> Real-time digital replicas used for testing and tuning control strategies.</li>
+        </ul>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Simulink_model_example2.png" alt="Simulation Tools">
+        <p class="quote">"Great engineers simulate, test, and adapt — long before deployment."</p>
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

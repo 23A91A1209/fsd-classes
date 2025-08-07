@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./menu.css">
+</head>
+<body>
+    <div onclick="Open()"class="menu">&#9776;</div>
+    <div class="mobile">
+        <span onclick="Close()" class="Clo">&times;</span>
+        <div>Home</div>
+        <div>About</div>
+        <div>Contact us</div>
+        <div>Pricing</div>
+        <div>Services</div>
+    </div>
+    <script>
+        function Close(){
+            document.getElementsByClassName("mobile")[0].style="left: -200px"
+        }
+        function Open(){
+            document.getElementsByClassName("mobile")[0].style="left:0px"
+        }
+    </script>
+</body>
+</html>

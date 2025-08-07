@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./retrive.css">
+</head>
+<body>
+   <div class="parent">
+        <button class="c1" onclick="fun1()" style="background-color:rgb(209, 14, 239)">TOP</button>
+        <button class="c2" onclick="fun2()" style="background-color:rgb(209, 14, 239)">Right</button>
+        <button class="c3" onclick="fun3()" style="background-color:rgb(209, 14, 239)">LEFT</button>
+        <button class="c4" onclick="fun4()" style="background-color:rgb(209, 14, 239)">Bottom</button>
+    </div>
+
+   
+
+    <script>
+        function fun1()
+        {
+            document.getElementsByClassName("c1")[0].style="top:30px" 
+        }
+        function fun2()
+        {
+            document.getElementsByClassName("c2")[0].style="right:30px" 
+        }
+        function fun3()
+        {
+            document.getElementsByClassName("c3")[0].style="left:30px" 
+        }
+        function fun4()
+        {
+            document.getElementsByClassName("c4")[0].style="bottom:30px" 
+        }
+
+        //console.log(document.getElementsByClassName("demo")[0].innerText="Browny")
+        //console.log(document.getElementById("id-tag"))4
+        //console.log(document.querySelectorAll("p"))
+        //console.log(document.querySelectorAll(".demo"))
+        //console.log(document.querySelectorAll("#id-tag"))
+        
+    </script>
+</body>
+</html>

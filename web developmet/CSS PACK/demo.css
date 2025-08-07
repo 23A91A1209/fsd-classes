@@ -1,0 +1,176 @@
+/* .para{
+    color:rgba(255,0,0,1);
+}
+.para-1{
+    color:rgba(255,0,0,0.5);
+}
+.para-2{
+    color:rgba(255,0,0,0.4);
+}
+.para-3{
+    color:rgba(255,0,0,0.3);
+}
+.para-4{
+    color:rgba(255,0,0,0.2);
+}
+
+.para-5{
+    color:rgba(0, 17, 255, 1);
+}
+.para-6{
+    color:rgba(0, 17, 255, 0.5);
+}
+.para-7{
+    color:rgba(0, 17, 255, 0.3);
+}
+.para-8{
+    color:rgba(0, 17, 255, 0.2);
+}
+.para-9{
+    color:rgb(246, 255, 0);
+}
+.para-10{
+   color:rgba(246, 255, 0, 0.5);
+}
+.para-11{
+    color:rgba(246, 255, 0, 0.3);
+}
+.para-12{
+    color:rgba(246, 255, 0, 0.2);
+}
+
+.para-13{
+    color:rgb(255, 0, 183,1);
+}
+.para-14{
+   color:rgb(255, 0, 183,0.5);
+}
+.para-15{
+   color:rgb(255, 0, 183,0.3);
+}
+.para-16{
+   color:rgb(255, 0, 183,0.2);
+} */
+/* 
+.para{
+    text-align: left;
+    text-align: right;
+
+}
+.para-1{
+   text-decoration: underline;
+    
+}
+.para-3{
+    text-decoration: underline;
+    text-decoration-color: blue;
+    text-decoration-thickness: 4px;
+    
+}
+.para-4{
+    word-spacing: 20px;
+    line-height: 40px;
+    text-indent: 100px;
+}
+.para-5{
+    text-decoration-line:line-through ;
+    text-indent: 100px;
+} 
+*/
+/* .first{
+    font-size:12px;
+}
+.second{
+    font-size: 12pt;
+} */
+/* .myimage{
+    width:50px;
+}
+.heading{
+    border: 5px solid red;
+
+    border-radius:100%;
+    text-align: center;
+
+} */
+.parent{
+    width:500px;
+    height:500px;
+    border:5px solid red;
+}
+.child{
+    width:90%;
+    border:5px solid green;
+}
+.demo-1{
+ width:100%;
+ height:100svh;
+ border:5px solid red;
+
+}
+.parent{
+    width:500px;
+    height:500px;
+    border:4px solid aqua;
+    border-bottom-left-radius: 250px; 
+    border-bottom-right-radius:250px;
+}
+.child{
+    width:calc(500px/2);
+    height:calc(500`px/2);
+    border:4px solid pink;
+    border-top-right-radius:50%;
+    border-top-left-radius:50%;
+    border-bottom-left-radius: 50%;
+    border-bottom-right-radius:50%;
+    
+}
+ /* .my_div{
+    width:700px;
+    height:1000px;
+    border:2px solid red;
+    /* background-color:pink; 
+    background-image:url("me3.jpg");
+    
+ } 
+ /* .my_div-1{
+    width:500px;
+    height:500px;
+    border:2px solid pink;
+    background-image:url("./images/logo.png");
+    background-repeat:repeat;
+    background-position: top center;
+ }
+.first{
+     width:600px;
+     height:600px;
+     border:5px solid red;
+     font-size:50px;
+     padding-top:40px;
+     padding:10px 30px 50px 70px;
+
+} */
+/* .first_1{
+   width:200px;
+   height:200px;
+   border:5px solid skyblue;
+}
+.second_2{
+   margin-top: 30px;
+   width:200px;
+   height:200px;
+   border:5px solid skyblue;
+}
+.parent{
+    width:100px;
+    height:100px;
+    border: 3px solid red;
+    padding top:40px;
+    padding bottom:40px;
+    padding left:40px;
+    padding center:40px;
+    
+    margin:30px;
+} */
+
+    

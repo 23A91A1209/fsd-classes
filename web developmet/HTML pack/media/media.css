@@ -1,0 +1,30 @@
+body{
+    width:100%;
+    height:100svh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* color:white; */
+    text-align: justify;
+}
+.demo{
+    
+    width:200px;
+    height:200px;
+    background-color: blue;
+}
+@media (max-width:800px){
+    .demo{
+        background-color: red;
+    }
+}
+@media (min-width:600px){
+    .demo{
+        background-color: aquamarine;
+    }
+}
+@media (min-width:900px)and(max-width:1024px){
+    .demo{
+        background-color: yellow;
+    }
+}

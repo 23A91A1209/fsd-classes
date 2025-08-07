@@ -1,0 +1,33 @@
+
+.mobile{
+    width:200px;
+    height:100svh;
+    background-color:rgb(195, 190, 190);
+    display:flex;
+    flex-direction: column;
+    align-items: end;
+    position:absolute;
+    left:0px;
+    top:0px;
+    transition: left 0.5s ease-out;
+    cursor: pointer;
+}
+.mobile div{
+    /* padding:8px; */
+    padding:10px 0px;
+    font-size: 24px;
+    border-radius: 10px;
+    border-bottom: 2px solid white;
+    width:200px;
+}
+.mobile div:hover{
+    background-color:grey;
+}
+.Clo{
+    font-size: 45px;
+    width:fit-content;
+    cursor: pointer;
+}
+.menu{
+
+}

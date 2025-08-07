@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>C++ STL Overview</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../lang_content.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <nav>
+    <h2>C++ STL</h2>
+    <ul>
+      <li><a href="#containers">🧱 Containers</a></li>
+      <li><a href="#iterators">🔁 Iterators</a></li>
+      <li><a href="#algorithms">⚡ Algorithms</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="content">
+
+    <!-- Containers Section -->
+    <section id="containers">
+      <div class="content-box">
+        <h2>🧱 Containers</h2>
+        <p>Containers are the core data structures provided by the STL to store collections of elements efficiently.</p>
+        <ul>
+          <li><code>vector</code>: Dynamic array with fast random access.</li>
+          <li><code>list</code>: Doubly linked list supporting efficient insertion and deletion.</li>
+          <li><code>deque</code>: Double-ended queue for adding/removing from both ends.</li>
+          <li><code>map</code>, <code>unordered_map</code>: Associative containers for key-value storage.</li>
+          <li><code>set</code>, <code>unordered_set</code>: Containers for storing unique elements.</li>
+        </ul>
+        <img src="./cpp_container.jpg" alt="STL Containers">
+        <p class="quote">"Choose the right container, and half the battle is won."</p>
+      </div>
+    </section>
+
+    <!-- Iterators Section -->
+    <section id="iterators">
+      <div class="content-box">
+        <h2>🔁 Iterators</h2>
+        <p>Iterators act as pointers that allow you to traverse containers and access their elements efficiently.</p>
+        <ul>
+          <li><strong>Types:</strong> Input, Output, Forward, Bidirectional, Random Access.</li>
+          <li><code>begin()</code> and <code>end()</code> are commonly used to get iterators.</li>
+          <li>Support for generic algorithms across all containers.</li>
+        </ul>
+        <img src="./cpp_iterators.png" alt="STL Iterators">
+        <p class="quote">"Iterators bridge the gap between containers and algorithms."</p>
+      </div>
+    </section>
+
+    <!-- Algorithms Section -->
+    <section id="algorithms">
+      <div class="content-box">
+        <h2>⚡ Algorithms</h2>
+        <p>The STL algorithms library provides efficient implementations for common data processing tasks.</p>
+        <ul>
+          <li><code>sort()</code>, <code>reverse()</code>, <code>shuffle()</code>: For rearranging elements.</li>
+          <li><code>find()</code>, <code>count()</code>, <code>binary_search()</code>: For searching.</li>
+          <li><code>accumulate()</code>, <code>lower_bound()</code>, <code>max_element()</code>: For computations and queries.</li>
+          <li>All work seamlessly with iterators to ensure flexibility.</li>
+        </ul>
+        <img src="./cpp_algo.jpeg" alt="STL Algorithms">
+        <p class="quote">"Why reinvent the wheel when STL has it optimized already?"</p>
+      </div>
+    </section>
+
+  </div>
+</body>
+</html>

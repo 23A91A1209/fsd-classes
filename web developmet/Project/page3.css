@@ -1,0 +1,78 @@
+.main{
+    width:100%;
+    height:1024px;
+    background-color: rgb(21, 169, 202);
+    position:relative;
+}
+.pag{
+    width:100%;
+    height:250px;
+    background-color: #3b006a;
+    position:relative;
+}
+.img{
+    width:1000px;
+    height:350px;
+    background-image: url('./page3.png');
+    background-size:contain;
+    background-repeat:no-repeat;
+    position: absolute;
+    left:550px;
+    top:0pd; 
+}
+.b1{
+    width:180px;
+    height:130px;
+    background-color: white;
+    background-image: url('./aiproducts.png');
+    position:absolute;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    right:590px;
+    top:35px;
+    background-repeat: no-repeat;
+} 
+.t{
+   position:absolute;
+   top:85px;
+   left:35px;
+
+} 
+.b2{
+    width:180px;
+    height:130px;
+    background-color: white;
+    background-image: url('./automation.png');
+    position:absolute;
+    display:flex;
+    /* justify-content: center; */
+    align-items: center;
+    right:390px;
+    top:35px;
+    background-repeat: no-repeat;
+}
+.img1{
+    width:650px;
+    height:550px;
+    background-image: url('./trail-5-removebg-preview.png');
+    position:absolute;
+    background-size: contain;
+    background-repeat: no-repeat;
+    left:350px;
+    top:350px;
+}
+.it{
+    font-size: 50px;
+    position:absolute;
+    right:700px;
+    top:430px;
+    color:aqua;
+}
+.t1{
+    font-size: 20px;
+    position:absolute;
+    right:750px;
+    top:520px;
+    color:black;
+}

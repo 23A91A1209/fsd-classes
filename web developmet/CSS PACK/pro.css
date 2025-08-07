@@ -1,0 +1,114 @@
+.head{
+    font-family: "Lobster Two", sans-serif;
+    font-size: 50px;
+    color:  #2c6e68;
+}
+.side{
+ font-family: "Roboto Serif", serif;
+ font-size: 25px;
+ font-weight: bold;
+ text-decoration-line: underline;
+}
+.about{
+   display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    gap:10rem;
+    padding: 2rem;
+    flex-wrap: wrap;
+    position: relative;
+}
+.mat{
+    width: 50%;
+    height:100px;
+    text-align: left;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 1rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    color: #000;
+}
+.img1{
+ position: absolute;
+ top:-10px;
+}
+#skincare {
+  background-color:rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 30px;
+  margin-top: 40px;
+   box-shadow: 0 4px 8px rgba(0,0,0,0.05);
+}
+
+#skincare h2 {
+  color: #2c6e68;
+  margin-bottom: 10px;
+}
+
+#skincare h3 {
+  color: #357d73;
+  margin-top: 20px;
+}
+
+#skincare ol, #skincare ul {
+  margin-left: 20px;
+}
+
+#skincare li {
+  line-height: 1.6;
+  margin-bottom: 10px;
+}
+.ingredients-section {
+    background-color: rgba(255, 255, 255, 0.3);
+    padding: 2rem;
+    margin: 2rem auto;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 1000px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.section-title {
+    font-family: 'Lobster Two', cursive;
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    color: #333;
+}
+
+.ingredient-columns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-around;
+}
+
+.column {
+    background-color: rgba(255, 255, 255, 0.5);
+    padding: 1.2rem;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 300px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.column h3 {
+    font-family: 'Roboto Serif', serif;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    color: #000;
+}
+
+.column ul {
+    list-style-type: none;
+    padding: 0;
+    color: #222;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.column li {
+    margin-bottom: 0.8rem;
+}
